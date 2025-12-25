@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <title>🎁 50 GB Bonus 🎁</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-align: center;
+    }
+
+    .box {
+      background: rgba(0,0,0,0.4);
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 400px;
+      width: 100%;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+    }
+
+    .gifts {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 30px;
+    }
+
+    .gift {
+      font-size: 70px;
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+
+    .gift:hover {
+      transform: scale(1.2);
+    }
+
+    #result img {
+      max-width: 300px;
+      border-radius: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box" id="quiz">
+    <h1>🎉 BONUS QUIZ 🎉</h1>
+    <p><strong>Kliko dhuratën për të marrë<br>50 GB falas 🎁</strong></p>
+
+    <div class="gifts">
+      <div class="gift" onclick="openGift()">🎁❓</div>
+      <div class="gift" onclick="openGift()">🎁❓</div>
+      <div class="gift" onclick="openGift()">🎁❓</div>
+    </div>
+  </div>
+
+  <div class="box" id="result" style="display:none;">
+    <h1>🎉 URIME! 🎉</h1>
+    <p>50 GB u aktivizuan me sukses 😎</p>
+    <img src="foto.jpg" alt="Surpriza">
+  </div>
+
+  <script>
+    function openGift() {
+      document.getElementById("quiz").style.display = "none";
+      document.getElementById("result").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
